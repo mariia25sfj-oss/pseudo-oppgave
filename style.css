@@ -1,0 +1,90 @@
+/* Basic page styles */
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+/* ---------- PSEUDO ELEMENTS ---------- */
+
+/* Decorative line before the heading */
+h1::before {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: black;
+  margin-bottom: 10px;
+}
+
+/* Star after each list item */
+li::after {
+  content: " ★";
+  color: orange;
+  font-size: 14px;
+}
+
+/* ---------- PSEUDO SELECTORS ---------- */
+
+/* Style odd list items */
+li:nth-child(odd) {
+  background-color: #f2f2f2;
+}
+
+/* First and last list item text color */
+li:first-child {
+  color: green;
+}
+
+li:last-child {
+  color: red;
+}
+
+/* Exclude one item from styling */
+li:not(.no-style) {
+  padding: 5px;
+}
+
+/* Button hover effect */
+button {
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: black;
+  color: white;
+  transition: 0.3s;
+}
+
+/* ---------- EXTRA ---------- */
+
+/* Highlighted section with before and after */
+.highlight {
+  position: relative;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.highlight::before,
+.highlight::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background-color: blue;
+  left: 0;
+}
+
+.highlight::before {
+  top: 0;
+}
+
+.highlight::after {
+  bottom: 0;
+}
+
+/* Focus effect on input */
+input:focus {
+  outline: none;
+  border: 2px solid blue;
+}
